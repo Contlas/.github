@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://contlas.com">
+    <img src="https://raw.githubusercontent.com/Contlas/.github/main/profile/mark.png" alt="Contlas" width="64" height="64" />
+  </a>
+</p>
+
 <h1 align="center">Contlas</h1>
 <p align="center"><strong>Multiple agents. One shared brain.</strong></p>
 
